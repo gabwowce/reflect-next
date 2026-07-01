@@ -1,0 +1,416 @@
+{
+  "nav": {
+    "home": "Home",
+    "mySpace": "My Space",
+    "myRituals": "My Rituals",
+    "membership": "Membership",
+    "about": "About",
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "ambientSoundOn": "Turn off ambient sound",
+    "ambientSoundOff": "Turn on ambient sound"
+  },
+  "auth": {
+    "emailRequired": "Please enter your email address",
+    "sendFailed": "Failed to send magic link",
+    "checkEmailToast": "Check your email for the magic link",
+    "checkEmailTitle": "Check your email",
+    "welcomeTitle": "Welcome",
+    "checkEmailSubtitle": "We've sent you a magic link to sign in.",
+    "welcomeSubtitle": "Enter your email to receive a magic link.",
+    "emailPlaceholder": "your@email.com",
+    "sending": "Sending...",
+    "sendMagicLink": "Send Magic Link",
+    "checkEmailNote": "Click the link in your email to sign in. The link will expire in 1 hour.",
+    "tryDifferentEmail": "Try a different email",
+    "noPasswordNote": "No password needed. We'll send you a secure link."
+  },
+  "landing": {
+    "hero": {
+      "eyebrow": "Reflect. Ask. Listen.",
+      "title": "A quiet space to understand yourself more clearly.",
+      "subtitle": "This is not about predicting the future. It's about drawing a card, sitting with a question, and noticing the patterns you've been overlooking.",
+      "ctaBegin": "Begin a Ritual",
+      "ctaEnterSpace": "Enter Your Space"
+    },
+    "trustBar": {
+      "items": [
+        "78 cards in the deck",
+        "4 ritual types",
+        "2 languages — LT & EN",
+        "Your data stays private — always"
+      ]
+    },
+    "steps": {
+      "eyebrow": "The ritual",
+      "heading": "Three unhurried steps",
+      "items": [
+        {
+          "num": "01",
+          "title": "Choose",
+          "body": "Pick a ritual — Open Reflection, Decision Clarity, Emotional Release, or a Daily Symbol."
+        },
+        {
+          "num": "02",
+          "title": "Draw",
+          "body": "Enter what's on your mind, then draw your cards from a full Rider–Waite deck."
+        },
+        {
+          "num": "03",
+          "title": "Reflect",
+          "body": "Read a grounded interpretation, then log how you feel to close the ritual."
+        }
+      ]
+    },
+    "insideRitual": {
+      "eyebrow": "Inside a ritual",
+      "heading": "This is what a ritual looks like",
+      "subheading": "Draw your cards. Read your interpretation. Notice what surfaces.",
+      "unlockLabel": "Unlock full reading — {price}"
+    },
+    "testimonials": {
+      "items": [
+        {
+          "quote": "I didn't expect to feel anything. Then the third card stopped me completely.",
+          "name": "Marta, 28"
+        },
+        {
+          "quote": "It's the first tarot app that doesn't feel like it's trying to sell me something mystical.",
+          "name": "Laura, 31"
+        },
+        {
+          "quote": "I use it every Sunday morning instead of scrolling. It actually makes me think.",
+          "name": "Ieva, 25"
+        }
+      ]
+    },
+    "why": {
+      "eyebrow": "Why Reflect",
+      "heading": "A psychological tool, not a prophecy.",
+      "body": "The cards are mirrors, not messengers. Each symbol is a prompt for honest attention — a way to name what you feel and ask a better question.",
+      "pillars": [
+        {
+          "title": "No prophecy, only presence",
+          "body": "We never claim to know the future. The focus is your present, seen clearly."
+        },
+        {
+          "title": "Rooted in psychology",
+          "body": "Symbols become prompts for reflection, self-inquiry, and honest attention."
+        },
+        {
+          "title": "A calm, candle-lit pace",
+          "body": "No noise, no pressure, no upsell mid-ritual. Just a quiet room for thinking."
+        },
+        {
+          "title": "Yours to keep",
+          "body": "Your reflections, moods, and patterns live in a private space only you see."
+        }
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Choose your depth",
+      "heading": "Begin free. Go deeper when it feels right.",
+      "badge": "Most Popular",
+      "ctas": [
+        "Begin free",
+        "Unlock a reading",
+        "Choose Plus",
+        "Choose Premium"
+      ]
+    },
+    "finalCta": {
+      "heading": "Sit down. Ask something honest. Listen to what surfaces.",
+      "subtext": "A few quiet minutes with yourself is a kind of care. Begin whenever you're ready.",
+      "button": "Begin a Ritual",
+      "note": "No account needed to begin. Your first ritual is free."
+    },
+    "footer": {
+      "tagline": "Reflect. Ask. Listen.",
+      "privacy": "Privacy",
+      "contact": "Contact",
+      "disclaimer": "All readings are symbolic and intended for personal reflection only. This experience does not replace professional advice."
+    }
+  },
+  "about": {
+    "heading": "About Reflect",
+    "subheading": "A space to pause, not predict.",
+    "intro": "Tarot, here, is a language of symbols — a way to slow down and notice what you already sense. We call our sessions rituals because they're intentional moments of reflection, not glimpses of fate.",
+    "approachHeading": "How We Approach It",
+    "approachIntro": "Three things shape every ritual:",
+    "approach1Title": "Symbolic Archetypes",
+    "approach1Desc": "78 tarot cards, read for meaning — not fortune.",
+    "approach2Title": "Gentle Reflection",
+    "approach2Desc": "Questions that clarify, never judge.",
+    "approach3Title": "Grounded AI",
+    "approach3Desc": "Contextual interpretation, never deterministic.",
+    "whoForHeading": "Who This Is For",
+    "whoForItems": [
+      "Uncertain about a decision",
+      "Wanting clarity without pressure",
+      "Curious about yourself, not the future"
+    ],
+    "whatNotHeading": "What This Is Not",
+    "whatNotItems": [
+      "Fortune-telling",
+      "Therapy",
+      "A decision made for you"
+    ],
+    "notClosing": "We offer perspective. What you do with it is yours.",
+    "experienceHeading": "The Experience",
+    "experienceIntro": "Every ritual follows a calm, intentional flow:",
+    "experienceSteps": [
+      "Prepare your mind with grounding",
+      "Ask what feels unclear or heavy",
+      "Reflect through contextual questions",
+      "Receive symbolic card insights",
+      "Close with a moment of awareness"
+    ],
+    "ctaLine": "Ready to reflect?",
+    "ctaButton": "Begin a Ritual",
+    "footer": "All rituals are symbolic and intended for personal reflection only. This experience does not replace professional advice."
+  },
+  "ritual": {
+    "preparation": {
+      "title": "Prepare Your Space",
+      "intro": "Take a moment to settle. Find a comfortable position. Let your shoulders drop. Take a breath.",
+      "note": "This ritual is a space for reflection — not prediction. There are no right or wrong answers. Trust what comes.",
+      "soundOn": "Ambient sound on",
+      "soundOff": "Ambient sound off",
+      "readyHint": "When you're ready, continue.",
+      "continueButton": "I'm Ready"
+    },
+    "typeSelector": {
+      "title": "What do you need right now?",
+      "subtitle": "Choose the path that calls to you.",
+      "options": {
+        "open": {
+          "title": "Open Reflection",
+          "description": "When things feel unclear or tangled."
+        },
+        "decision": {
+          "title": "Decision Clarity",
+          "description": "When you're stuck between options."
+        },
+        "emotional": {
+          "title": "Emotional Release",
+          "description": "When emotions feel heavy or overwhelming."
+        },
+        "daily": {
+          "title": "Daily Symbol",
+          "description": "A brief symbolic reflection for today."
+        }
+      }
+    },
+    "question": {
+      "title": "What feels unclear or heavy right now?",
+      "subtitle": "Your question doesn't need to be perfect. Speak from the heart.",
+      "placeholder": "What is on your mind right now?",
+      "continueButton": "Continue",
+      "privacyNote": "Your question stays private and is only saved if you choose to save this ritual."
+    },
+    "decision": {
+      "questionStep": {
+        "title": "What decision feels stuck right now?",
+        "subtitle": "Describe the situation you're weighing.",
+        "placeholder": "I'm trying to decide whether to...",
+        "continueButton": "Continue"
+      },
+      "optionsStep": {
+        "title": "Name your two options",
+        "subtitle": "Keep them simple—just enough to identify each path.",
+        "optionALabel": "Option A",
+        "optionAPlaceholder": "e.g., Stay in my current role",
+        "optionBLabel": "Option B",
+        "optionBPlaceholder": "e.g., Accept the new opportunity",
+        "submitButton": "Draw Cards for Each Path"
+      }
+    },
+    "emotional": {
+      "grounding": {
+        "high": "You've been carrying a lot. This is a space to acknowledge that weight without fixing anything.",
+        "low": "Even small weights can accumulate. Let's bring gentle attention to what's present.",
+        "medium": "Sometimes naming what we carry is the first step toward release."
+      },
+      "title": "What feels heavy right now?",
+      "subtitle": "You don't need to explain. Just name it.",
+      "placeholder": "What I'm holding...",
+      "submitButton": "Draw Cards",
+      "footerNote": "This ritual is shorter—focused on acknowledgment, not analysis."
+    },
+    "personalRitual": {
+      "loadingTitle": "Preparing your personal reflection...",
+      "loadingSubtitle": "Creating questions based on your inquiry",
+      "unableToLoad": "Unable to load questions.",
+      "tryAgain": "Try Again",
+      "progressLabel": "Reflection {current} of {total}",
+      "introLine1": "Before we draw the cards, take a moment to reflect.",
+      "introLine2": "There are no right or wrong answers — only your truth in this moment.",
+      "back": "Back",
+      "continueButton": "Continue",
+      "drawCards": "Draw the Cards",
+      "questions": {
+        "uncertainty": {
+          "question": "When facing the unknown, what tends to be your first response?",
+          "options": {
+            "curiosity": "I feel curious — I want to explore",
+            "caution": "I pause — I need time to think",
+            "anxiety": "I feel uneasy — uncertainty is uncomfortable",
+            "action": "I move forward — I'll figure it out as I go"
+          }
+        },
+        "seeking": {
+          "question": "What are you most longing for right now?",
+          "options": {
+            "clarity": "Clarity — understanding my path",
+            "change": "Change — something new or different",
+            "stability": "Stability — grounding and security",
+            "freedom": "Freedom — space to be myself"
+          }
+        },
+        "holding": {
+          "question": "Do you find it easier to hold on or let go?",
+          "options": {
+            "hold": "I tend to hold on — even when it's hard",
+            "release": "I can let go when I need to",
+            "struggle": "I struggle with both",
+            "depends": "It depends on what I'm facing"
+          }
+        }
+      }
+    },
+    "cardSpread": {
+      "yourQuestion": "Your question",
+      "cardCountOne": "card",
+      "cardCountMany": "cards",
+      "drawnPrompt": "The cards have been drawn. Ready to receive your reflection?",
+      "revealButton": "Reveal the Reading",
+      "contemplating": "Contemplating...",
+      "tapHint": "Tap each card to reveal it"
+    },
+    "spreadNames": {
+      "single": "Daily Card",
+      "three-card": "Past, Present, Future",
+      "five-card": "Deeper Insight",
+      "decision": "Two Paths",
+      "emotional": "Release"
+    },
+    "card": {
+      "reversed": "Reversed",
+      "tapToReveal": "Tap to reveal"
+    },
+    "position": {
+      "present": "Present Situation",
+      "influences": "Influencing Forces",
+      "guidance": "Guidance",
+      "themeOfDay": "Theme of the Day",
+      "challenge": "Challenge",
+      "pastInfluence": "Past Influence",
+      "futurePotential": "Future Potential",
+      "acknowledge": "What to Acknowledge",
+      "release": "Permission to Release",
+      "energy": "Energy"
+    },
+    "readingResult": {
+      "yourReflection": "Your reflection",
+      "disclaimerLine1": "This reading is a symbolic reflection, not a prediction.",
+      "disclaimerLine2": "Use it as a lens for contemplation, not a rule to follow.",
+      "continueDefault": "Begin a new ritual",
+      "continueNext": "Continue"
+    },
+    "paywall": {
+      "title": "Your Reflection Begins",
+      "continueText": "Continue your reflection with the full interpretation.",
+      "unlockTitle": "Unlock This Reading",
+      "unlockDesc": "Full symbolic interpretation and reflection questions for this reading only.",
+      "priceOneTime": "one-time",
+      "comingSoon": "Coming Soon",
+      "plusLink": "Go Plus (€8/mo) — unlimited full readings",
+      "premiumLink": "Go Premium (€12/mo) — full readings + full My Space",
+      "continueFree": "Continue without full interpretation →",
+      "continueFreeNote": "You can still save this ritual and reflect on your cards."
+    },
+    "save": {
+      "title": "Ritual Complete",
+      "subtitle": "Would you like to save this ritual to revisit later?",
+      "saveButton": "Save to My Rituals",
+      "saving": "Saving...",
+      "signInButton": "Sign in to Save",
+      "signInNote": "Create a free account to save your rituals.",
+      "skipButton": "Skip and Finish",
+      "toastError": "Failed to save ritual. Please try again.",
+      "toastSuccess": "Ritual saved to your history."
+    },
+    "daily": {
+      "closeButton": "Close"
+    },
+    "overlay": {
+      "changeRitual": "← Change ritual",
+      "complete": "Ritual Complete"
+    },
+    "reflection": {
+      "title": "How do you feel now?",
+      "subtitle": "Take a moment to notice.",
+      "addNote": "+ Add a note (optional)",
+      "notePlaceholder": "Any thoughts you want to capture...",
+      "completeButton": "Complete Ritual",
+      "emotions": {
+        "calm": "Calm",
+        "hopeful": "Hopeful",
+        "grateful": "Grateful",
+        "inspired": "Inspired",
+        "lighter": "Lighter",
+        "curious": "Curious",
+        "reflective": "Reflective",
+        "uncertain": "Uncertain",
+        "confused": "Confused",
+        "overwhelmed": "Overwhelmed",
+        "anxious": "Anxious",
+        "sad": "Sad",
+        "frustrated": "Frustrated",
+        "tired": "Tired"
+      }
+    },
+    "reading": {
+      "decisionPreviewIntro": "As you consider your decision about \"{question}\", let's look at what each path asks of you.",
+      "decisionClosing": "Neither path is \"correct.\" Each asks something different of you. {optionA} carries the energy of {keywordA1} and {keywordA2}, while {optionB} brings {keywordB1} and {keywordB2}.",
+      "decisionNote": "This is not about prediction—it's about understanding what each choice would require of you.",
+      "emotionalIntro": "You've named what feels heavy: \"{question}\". The cards offer acknowledgment, not solutions.",
+      "emotionalClosing": "What you're feeling is valid. The cards don't ask you to fix anything right now. They simply reflect what's already true: that {keyword1} and {keyword2} are part of this moment.",
+      "emotionalNote": "You have permission to feel this without rushing toward resolution.",
+      "openIntro": "As you sit with your question about \"{question}\", the cards have assembled to offer their reflection.",
+      "multiCardNote": "Together, these {count} cards weave a narrative that invites deeper reflection. ",
+      "interplay": "The interplay of {keywords} suggests themes worth exploring in relation to your question.",
+      "reflectionQuestionsHeading": "Some questions for reflection:",
+      "closingNote": "Remember: these symbols are mirrors, not maps. They reflect what already lives within you, waiting to be acknowledged.",
+      "cardAppears": "{cardName} appears as \"{position}\".",
+      "reversedContext": "In its reversed position, this card suggests that these themes may be blocked, internalized, or manifesting in unexpected ways. ",
+      "dailyReflection": "{cardName} arrives today as a quiet symbol. {meaning} {prompt} Let this sit with you—no action required."
+    }
+  },
+  "meta": {
+    "home": {
+      "title": "Reflect — Tarot-Guided Reflection",
+      "description": "A quiet ritual space for tarot-guided self-reflection. Draw cards, explore questions, and find clarity."
+    },
+    "about": {
+      "title": "About — Reflect",
+      "description": "Learn what Reflect is, how it works, and who it is for."
+    },
+    "auth": {
+      "title": "Sign In — Reflect",
+      "description": "Sign in to Reflect to save your rituals and access your reflection space."
+    },
+    "membership": {
+      "title": "Membership — Reflect",
+      "description": "Choose your Reflect membership. Start for free, unlock full readings, or subscribe for unlimited access."
+    },
+    "myRituals": {
+      "title": "My Rituals — Reflect",
+      "description": "Your saved tarot rituals and past reflections."
+    },
+    "space": {
+      "title": "My Space — Reflect",
+      "description": "Your personal reflection space. Journal, check in, and begin a ritual."
+    }
+  }
+}

@@ -1,0 +1,416 @@
+{
+  "nav": {
+    "home": "Pradžia",
+    "mySpace": "Mano erdvė",
+    "myRituals": "Mano ritualai",
+    "membership": "Narystė",
+    "about": "Apie",
+    "signIn": "Prisijungti",
+    "signOut": "Atsijungti",
+    "ambientSoundOn": "Išjungti foninį garsą",
+    "ambientSoundOff": "Įjungti foninį garsą"
+  },
+  "auth": {
+    "emailRequired": "Įveskite savo el. pašto adresą",
+    "sendFailed": "Nepavyko išsiųsti prisijungimo nuorodos",
+    "checkEmailToast": "Patikrinkite savo el. paštą — atsiuntėme prisijungimo nuorodą",
+    "checkEmailTitle": "Patikrinkite savo el. paštą",
+    "welcomeTitle": "Sveiki",
+    "checkEmailSubtitle": "Atsiuntėme jums prisijungimo nuorodą.",
+    "welcomeSubtitle": "Įveskite el. paštą, kad gautumėte prisijungimo nuorodą.",
+    "emailPlaceholder": "jusu@pastas.com",
+    "sending": "Siunčiama...",
+    "sendMagicLink": "Siųsti nuorodą",
+    "checkEmailNote": "Paspauskite nuorodą savo el. laiške, kad prisijungtumėte. Nuoroda nustos veikti po 1 valandos.",
+    "tryDifferentEmail": "Bandyti su kitu el. paštu",
+    "noPasswordNote": "Slaptažodis nereikalingas. Atsiųsime jums saugią nuorodą."
+  },
+  "landing": {
+    "hero": {
+      "eyebrow": "Apmąstyk. Klausk. Klausykis.",
+      "title": "Rami erdvė aiškiau pažinti save.",
+      "subtitle": "Tai nėra apie ateities spėjimą. Tai apie kortos ištraukimą, buvimą su klausimu ir pastebėjimą modelių, kuriuos dažnai praleidžiate.",
+      "ctaBegin": "Pradėti ritualą",
+      "ctaEnterSpace": "Eiti į savo erdvę"
+    },
+    "trustBar": {
+      "items": [
+        "78 kortos kaladėje",
+        "4 ritualų tipai",
+        "2 kalbos — LT ir EN",
+        "Jūsų duomenys visada lieka privatūs"
+      ]
+    },
+    "steps": {
+      "eyebrow": "Ritualas",
+      "heading": "Trys neskubūs žingsniai",
+      "items": [
+        {
+          "num": "01",
+          "title": "Pasirink",
+          "body": "Pasirink ritualą — Laisvą refleksiją, Sprendimo aiškumą, Emocijų atleidimą arba Dienos simbolį."
+        },
+        {
+          "num": "02",
+          "title": "Ištrauk",
+          "body": "Įvesk tai, kas rūpi, ir ištrauk kortas iš pilnos Rider–Waite kaladės."
+        },
+        {
+          "num": "03",
+          "title": "Apmąstyk",
+          "body": "Perskaityk įžemintą interpretaciją, tada užrašyk, kaip jautiesi, kad užbaigtum ritualą."
+        }
+      ]
+    },
+    "insideRitual": {
+      "eyebrow": "Ritualo viduje",
+      "heading": "Taip atrodo ritualas",
+      "subheading": "Ištrauk kortas. Perskaityk interpretaciją. Pastebėk, kas iškyla.",
+      "unlockLabel": "Atrakinti pilną skaitymą — {price}"
+    },
+    "testimonials": {
+      "items": [
+        {
+          "quote": "Nesitikėjau nieko pajusti. Tada trečia korta mane visiškai sustabdė.",
+          "name": "Marta, 28"
+        },
+        {
+          "quote": "Tai pirma tarot programėlė, kuri nesijaučia bandanti parduoti man kažką mistiško.",
+          "name": "Laura, 31"
+        },
+        {
+          "quote": "Naudoju ją kiekvieną sekmadienio rytą vietoj scrollinimo. Ji tikrai priverčia mąstyti.",
+          "name": "Ieva, 25"
+        }
+      ]
+    },
+    "why": {
+      "eyebrow": "Kodėl Reflect",
+      "heading": "Psichologinis įrankis, ne pranašystė.",
+      "body": "Kortos yra veidrodžiai, ne pasiuntiniai. Kiekvienas simbolis — paskata nuoširdžiam dėmesiui, būdas įvardyti, ką jaučiate, ir užduoti geresnį klausimą.",
+      "pillars": [
+        {
+          "title": "Ne pranašystė, o buvimas dabartyje",
+          "body": "Mes niekada neteigiame žinantys ateitį. Dėmesys skiriamas jūsų dabarčiai, matomai aiškiai."
+        },
+        {
+          "title": "Įsišaknijęs psichologijoje",
+          "body": "Simboliai tampa paskata refleksijai, savistabai ir nuoširdžiam dėmesiui."
+        },
+        {
+          "title": "Ramus, žvakių šviesos tempas",
+          "body": "Jokio triukšmo, spaudimo ar pardavimų vidury ritualo. Tik rami erdvė mąstymui."
+        },
+        {
+          "title": "Lieka tau",
+          "body": "Jūsų refleksijos, nuotaikos ir modeliai gyvena privačioje erdvėje, kurią matote tik jūs."
+        }
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Pasirink savo gylį",
+      "heading": "Pradėk nemokamai. Gilink, kai jausiesi pasiruošęs.",
+      "badge": "Populiariausias",
+      "ctas": [
+        "Pradėti nemokamai",
+        "Atrakinti skaitymą",
+        "Rinktis Plus",
+        "Rinktis Premium"
+      ]
+    },
+    "finalCta": {
+      "heading": "Atsisėsk. Užduok kažką nuoširdaus. Išklausyk, kas iškyla.",
+      "subtext": "Kelios ramios minutės su savimi — tai savirūpos forma. Pradėk, kai būsi pasiruošęs.",
+      "button": "Pradėti ritualą",
+      "note": "Paskyros nereikia, kad pradėtum. Jūsų pirmas ritualas — nemokamas."
+    },
+    "footer": {
+      "tagline": "Apmąstyk. Klausk. Klausykis.",
+      "privacy": "Privatumas",
+      "contact": "Kontaktai",
+      "disclaimer": "Visi skaitymai yra simboliniai ir skirti tik asmeninei refleksijai. Ši patirtis nepakeičia profesionalios konsultacijos."
+    }
+  },
+  "about": {
+    "heading": "Apie Reflect",
+    "subheading": "Erdvė sustoti, ne nuspėti.",
+    "intro": "Tarot čia — simbolių kalba, padedanti sulėtėti ir pastebėti tai, ką jau nujaučiate. Savo seansus vadiname ritualais, nes tai sąmoningos refleksijos akimirkos, o ne ateities nuojautos.",
+    "approachHeading": "Mūsų požiūris",
+    "approachIntro": "Kiekvieną ritualą formuoja trys dalykai:",
+    "approach1Title": "Simboliniai archetipai",
+    "approach1Desc": "78 tarot kortos, skaitomos prasmei, ne lemčiai.",
+    "approach2Title": "Švelni refleksija",
+    "approach2Desc": "Klausimai, kurie aiškina, ne vertina.",
+    "approach3Title": "Įžeminta AI",
+    "approach3Desc": "Kontekstinė interpretacija, niekada nedeterministinė.",
+    "whoForHeading": "Kam tai skirta",
+    "whoForItems": [
+      "Netikrumas dėl sprendimo",
+      "Aiškumas be spaudimo",
+      "Smalsumas apie save, ne ateitį"
+    ],
+    "whatNotHeading": "Kas tai nėra",
+    "whatNotItems": [
+      "Ateities spėjimas",
+      "Terapija",
+      "Sprendimas už jus"
+    ],
+    "notClosing": "Mes siūlome perspektyvą. Ką su ja darysite — priklauso nuo jūsų.",
+    "experienceHeading": "Patirties eiga",
+    "experienceIntro": "Kiekvienas ritualas teka ramiai ir sąmoningai:",
+    "experienceSteps": [
+      "Pasiruoškite įsižeminimu",
+      "Užduokite tai, kas neaišku ar slegia",
+      "Apmąstykite per kontekstinius klausimus",
+      "Gaukite simbolines kortų įžvalgas",
+      "Užbaikite sąmoningumo akimirka"
+    ],
+    "ctaLine": "Pasiruošę apmąstyti?",
+    "ctaButton": "Pradėti ritualą",
+    "footer": "Visi ritualai yra simboliniai ir skirti tik asmeninei refleksijai. Ši patirtis nepakeičia profesionalios konsultacijos."
+  },
+  "ritual": {
+    "preparation": {
+      "title": "Pasiruoškite savo erdvę",
+      "intro": "Akimirką nurimkite. Atsisėskite patogiai. Atleiskite pečius. Įkvėpkite.",
+      "note": "Šis ritualas yra refleksijos, ne pranašystės erdvė. Nėra teisingų ar neteisingų atsakymų. Pasitikėkite tuo, kas ateina.",
+      "soundOn": "Foninis garsas įjungtas",
+      "soundOff": "Foninis garsas išjungtas",
+      "readyHint": "Kai būsite pasiruošę, tęskite.",
+      "continueButton": "Pradėkime"
+    },
+    "typeSelector": {
+      "title": "Ko jums reikia šiuo metu?",
+      "subtitle": "Pasirinkite kelią, kuris jus šaukia.",
+      "options": {
+        "open": {
+          "title": "Laisva refleksija",
+          "description": "Kai viskas jaučiasi neaišku ar susipynę."
+        },
+        "decision": {
+          "title": "Sprendimo aiškumas",
+          "description": "Kai jaučiatės įstrigę tarp galimybių."
+        },
+        "emotional": {
+          "title": "Emocinis atsileidimas",
+          "description": "Kai emocijos jaučiasi sunkios ar slegiančios."
+        },
+        "daily": {
+          "title": "Dienos simbolis",
+          "description": "Trumpa simbolinė šios dienos refleksija."
+        }
+      }
+    },
+    "question": {
+      "title": "Kas šiuo metu jaučiasi neaišku ar slegia?",
+      "subtitle": "Jūsų klausimas neturi būti tobulas. Kalbėkite iš širdies.",
+      "placeholder": "Kas šiuo metu sukasi jūsų mintyse?",
+      "continueButton": "Tęsti",
+      "privacyNote": "Jūsų klausimas išlieka privatus ir išsaugomas tik tuomet, kai pasirenkate išsaugoti šį ritualą."
+    },
+    "decision": {
+      "questionStep": {
+        "title": "Koks sprendimas šiuo metu jaučiasi įstrigęs?",
+        "subtitle": "Apibūdinkite situaciją, kurią svarstote.",
+        "placeholder": "Bandau nuspręsti, ar...",
+        "continueButton": "Tęsti"
+      },
+      "optionsStep": {
+        "title": "Įvardinkite savo dvi galimybes",
+        "subtitle": "Laikykite jas paprastas — tiek, kad atpažintumėte kiekvieną kelią.",
+        "optionALabel": "Galimybė A",
+        "optionAPlaceholder": "pvz., Likti dabartiniame darbe",
+        "optionBLabel": "Galimybė B",
+        "optionBPlaceholder": "pvz., Priimti naują galimybę",
+        "submitButton": "Ištraukti kortas kiekvienam keliui"
+      }
+    },
+    "emotional": {
+      "grounding": {
+        "high": "Jūs nešiotės daug. Tai erdvė pripažinti šį svorį, nieko netaisant.",
+        "low": "Net mažas svoris gali kauptis. Skirkime švelnų dėmesį tam, kas yra dabar.",
+        "medium": "Kartais tai, ką nešiojamės, įvardinti — pirmas žingsnis link atsileidimo."
+      },
+      "title": "Kas šiuo metu jaučiasi sunkiai?",
+      "subtitle": "Jums nereikia aiškinti. Tiesiog įvardinkite.",
+      "placeholder": "Tai, ką nešiojuosi...",
+      "submitButton": "Ištraukti kortas",
+      "footerNote": "Šis ritualas trumpesnis — sutelktas į pripažinimą, ne analizę."
+    },
+    "personalRitual": {
+      "loadingTitle": "Ruošiama jūsų asmeninė refleksija...",
+      "loadingSubtitle": "Kuriami klausimai pagal jūsų užklausą",
+      "unableToLoad": "Nepavyko įkelti klausimų.",
+      "tryAgain": "Bandyti vėl",
+      "progressLabel": "Refleksija {current} iš {total}",
+      "introLine1": "Prieš traukdami kortas, skirkite akimirką apmąstymui.",
+      "introLine2": "Nėra teisingų ar neteisingų atsakymų — tik jūsų tiesa šiuo metu.",
+      "back": "Atgal",
+      "continueButton": "Tęsti",
+      "drawCards": "Traukti kortas",
+      "questions": {
+        "uncertainty": {
+          "question": "Susidūrę su nežinomybe, kokia paprastai būna jūsų pirmoji reakcija?",
+          "options": {
+            "curiosity": "Jaučiuosi smalsus/-i — norisi tyrinėti",
+            "caution": "Sustoju — man reikia laiko pamąstyti",
+            "anxiety": "Jaučiu nerimą — nežinomybė kelia diskomfortą",
+            "action": "Žengiu į priekį — susitvarkysiu eigoje"
+          }
+        },
+        "seeking": {
+          "question": "Ko šiuo metu labiausiai ilgitės?",
+          "options": {
+            "clarity": "Aiškumo — supratimo apie savo kelią",
+            "change": "Pokyčio — kažko naujo ar kitokio",
+            "stability": "Stabilumo — įsižeminimo ir saugumo",
+            "freedom": "Laisvės — erdvės būti savimi"
+          }
+        },
+        "holding": {
+          "question": "Ar jums lengviau laikytis, ar paleisti?",
+          "options": {
+            "hold": "Dažniausiai laikausi — net kai sunku",
+            "release": "Galiu paleisti, kai reikia",
+            "struggle": "Sunkiai sekasi ir vienas, ir kitas",
+            "depends": "Priklauso nuo to, su kuo susiduriu"
+          }
+        }
+      }
+    },
+    "cardSpread": {
+      "yourQuestion": "Jūsų klausimas",
+      "cardCountOne": "korta",
+      "cardCountMany": "kortos",
+      "drawnPrompt": "Kortos ištrauktos. Pasiruošę priimti savo refleksiją?",
+      "revealButton": "Atskleisti skaitymą",
+      "contemplating": "Apmąstoma...",
+      "tapHint": "Bakstelėkite kiekvieną kortą, kad atskleistumėte"
+    },
+    "spreadNames": {
+      "single": "Dienos korta",
+      "three-card": "Praeitis, dabartis, ateitis",
+      "five-card": "Gilesnė įžvalga",
+      "decision": "Du keliai",
+      "emotional": "Atsileidimas"
+    },
+    "card": {
+      "reversed": "Apversta",
+      "tapToReveal": "Bakstelėkite, kad atskleistumėte"
+    },
+    "position": {
+      "present": "Dabartinė situacija",
+      "influences": "Veikiantys veiksniai",
+      "guidance": "Kryptis",
+      "themeOfDay": "Dienos tema",
+      "challenge": "Iššūkis",
+      "pastInfluence": "Praeities įtaka",
+      "futurePotential": "Ateities potencialas",
+      "acknowledge": "Kas turi būti pripažinta",
+      "release": "Leidimas paleisti",
+      "energy": "Energija"
+    },
+    "readingResult": {
+      "yourReflection": "Jūsų refleksija",
+      "disclaimerLine1": "Šis skaitymas yra simbolinė refleksija, ne pranašystė.",
+      "disclaimerLine2": "Naudokite jį kaip prizmę apmąstymui, ne taisyklę, kurios reikia laikytis.",
+      "continueDefault": "Pradėti naują ritualą",
+      "continueNext": "Tęsti"
+    },
+    "paywall": {
+      "title": "Jūsų refleksija prasideda",
+      "continueText": "Tęskite savo refleksiją su pilna interpretacija.",
+      "unlockTitle": "Atrakinkite šį skaitymą",
+      "unlockDesc": "Pilna simbolinė interpretacija ir refleksijos klausimai tik šiam skaitymui.",
+      "priceOneTime": "vienkartinis",
+      "comingSoon": "Greitai",
+      "plusLink": "Rinkitės Plus (€8/mėn.) — neribota pilnų skaitymų prieiga",
+      "premiumLink": "Rinkitės Premium (€12/mėn.) — pilni skaitymai + pilna Mano erdvė",
+      "continueFree": "Tęsti be pilnos interpretacijos →",
+      "continueFreeNote": "Vis tiek galite išsaugoti šį ritualą ir apmąstyti savo kortas."
+    },
+    "save": {
+      "title": "Ritualas baigtas",
+      "subtitle": "Norėtumėte išsaugoti šį ritualą, kad galėtumėte sugrįžti vėliau?",
+      "saveButton": "Išsaugoti mano ritualuose",
+      "saving": "Išsaugoma...",
+      "signInButton": "Prisijungti, kad išsaugotumėte",
+      "signInNote": "Susikurkite nemokamą paskyrą, kad išsaugotumėte savo ritualus.",
+      "skipButton": "Praleisti ir baigti",
+      "toastError": "Nepavyko išsaugoti ritualo. Bandykite dar kartą.",
+      "toastSuccess": "Ritualas išsaugotas jūsų istorijoje."
+    },
+    "daily": {
+      "closeButton": "Uždaryti"
+    },
+    "overlay": {
+      "changeRitual": "← Keisti ritualą",
+      "complete": "Ritualas baigtas"
+    },
+    "reflection": {
+      "title": "Kaip jaučiatės dabar?",
+      "subtitle": "Skirkite akimirką tai pastebėti.",
+      "addNote": "+ Pridėti pastabą (neprivaloma)",
+      "notePlaceholder": "Bet kokios mintys, kurias norite užfiksuoti...",
+      "completeButton": "Baigti ritualą",
+      "emotions": {
+        "calm": "Rami",
+        "hopeful": "Viltinga",
+        "grateful": "Dėkinga",
+        "inspired": "Įkvėpta",
+        "lighter": "Lengvesnė",
+        "curious": "Smalsi",
+        "reflective": "Apmąstanti",
+        "uncertain": "Netikra",
+        "confused": "Sutrikusi",
+        "overwhelmed": "Slegianti",
+        "anxious": "Nerimastinga",
+        "sad": "Liūdna",
+        "frustrated": "Nusivylusi",
+        "tired": "Pavargusi"
+      }
+    },
+    "reading": {
+      "decisionPreviewIntro": "Svarstydami savo sprendimą apie \"{question}\", pažvelkime, ko iš jūsų prašo kiekvienas kelias.",
+      "decisionClosing": "Nei vienas kelias nėra „teisingas“. Kiekvienas iš jūsų prašo kažko skirtingo. {optionA} neša {keywordA1} ir {keywordA2} energiją, o {optionB} atneša {keywordB1} ir {keywordB2}.",
+      "decisionNote": "Tai nėra apie pranašystę — tai apie supratimą, ko iš jūsų pareikalautų kiekvienas pasirinkimas.",
+      "emotionalIntro": "Įvardijote tai, kas jaučiasi sunkiai: \"{question}\". Kortos suteikia pripažinimą, ne sprendimus.",
+      "emotionalClosing": "Tai, ką jaučiate, yra tikra. Kortos neprašo jūsų nieko taisyti dabar. Jos tiesiog atspindi tai, kas jau tiesa: kad {keyword1} ir {keyword2} yra šios akimirkos dalis.",
+      "emotionalNote": "Turite leidimą tai jausti, neskubėdami siekti išsprendimo.",
+      "openIntro": "Sėdėdami su savo klausimu apie \"{question}\", kortos susirinko pasiūlyti savo refleksiją.",
+      "multiCardNote": "Kartu šios {count} kortos supina pasakojimą, kviečiantį gilesnei refleksijai. ",
+      "interplay": "{keywords} sąveika atskleidžia temas, vertas tyrinėti jūsų klausimo kontekste.",
+      "reflectionQuestionsHeading": "Keli klausimai apmąstymui:",
+      "closingNote": "Atminkite: šie simboliai yra veidrodžiai, ne žemėlapiai. Jie atspindi tai, kas jau gyvena jumyse, laukdami, kad būtų pripažinti.",
+      "cardAppears": "{cardName} pasirodo kaip „{position}“.",
+      "reversedContext": "Apverstoje padėtyje šios kortos siūlomos temos gali būti blokuotos, internalizuotos arba pasireiškiančios netikėtais būdais. ",
+      "dailyReflection": "{cardName} ateina šiandien kaip tylus simbolis. {meaning} {prompt} Leiskite tam pabūti su jumis — veiksmų nereikia."
+    }
+  },
+  "meta": {
+    "home": {
+      "title": "Reflect — Taro Refleksija",
+      "description": "Tylos ritualo erdvė taro pagrindu savirefleksijai. Traukite kortas, tyrinėkite klausimus, ieškokite aiškumo."
+    },
+    "about": {
+      "title": "Apie — Reflect",
+      "description": "Sužinokite, kas yra Reflect, kaip tai veikia ir kam tai skirta."
+    },
+    "auth": {
+      "title": "Prisijungti — Reflect",
+      "description": "Prisijunkite prie Reflect, kad galėtumėte išsaugoti savo ritualus ir pasiekti refleksijos erdvę."
+    },
+    "membership": {
+      "title": "Narystė — Reflect",
+      "description": "Pasirinkite savo Reflect narystę. Pradėkite nemokamai, atrakinkite pilnas interpretacijas."
+    },
+    "myRituals": {
+      "title": "Mano Ritualai — Reflect",
+      "description": "Jūsų išsaugoti taro ritualai ir praeities refleksijos."
+    },
+    "space": {
+      "title": "Mano Erdvė — Reflect",
+      "description": "Jūsų asmeninė refleksijos erdvė. Rašykite dienoraštį, patikrinkite savijautą, pradėkite ritualą."
+    }
+  }
+}
